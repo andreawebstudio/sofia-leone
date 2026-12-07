@@ -121,7 +121,6 @@ strong { font-weight: 600; color: var(--cocoa); }
 .btn--outline { background: rgba(255,255,255,.55); color: var(--cocoa); border-color: var(--cocoa); }
 .btn--outline:hover { background: var(--cocoa); border-color: var(--cocoa); color: var(--white); box-shadow: none; }
 .btn svg { width: 18px; height: 18px; flex: none; transition: transform 300ms var(--ease); }
-.btn:hover svg { transform: translateY(2px); }
 .section-cta { text-align: center; margin-top: clamp(40px, 3rem + 1vw, 60px); }
 
 /* ---------- 5. Header ---------- */
@@ -194,7 +193,6 @@ strong { font-weight: 600; color: var(--cocoa); }
     radial-gradient(ellipse 60% 55% at 50% 50%, rgba(255,255,255,.5), rgba(255,255,255,0) 72%),
     rgba(255, 255, 255, .6);
 }
-.hero::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 80px; z-index: -1; background: linear-gradient(to bottom, rgba(255,255,255,0), var(--white)); }
 .hero__content { max-width: 920px; margin-inline: auto; padding-inline: var(--gutter); }
 .hero .eyebrow { margin-bottom: clamp(20px, 2.5vw, 30px); }
 .hero h1 { margin-bottom: clamp(20px, 2.4vw, 30px); color: var(--cocoa); }
@@ -333,8 +331,9 @@ strong { font-weight: 600; color: var(--cocoa); }
 .place__badge { display: inline-block; margin-top: 12px; padding: 4px 12px; border-radius: 999px; border: 1px solid var(--sand); font-size: .8rem; font-weight: 500; color: var(--clay-ink); }
 
 /* ---------- 13. FAQ ---------- */
-.faq { max-width: 860px; margin: 0 auto; background: var(--cream); border: var(--hairline); border-radius: var(--radius); box-shadow: var(--shadow-soft); padding: 4px clamp(20px, 3vw, 40px); }
-.faq__item + .faq__item { border-top: 1px solid rgba(205, 180, 154, .6); }
+.faq { max-width: 860px; margin: 0 auto; display: grid; gap: 14px; }
+.faq__item { background: var(--cream); border: var(--hairline); border-radius: var(--radius); box-shadow: var(--shadow-soft); padding: 0 clamp(20px, 3vw, 32px); transition: box-shadow 300ms var(--ease), border-color 300ms var(--ease); }
+.faq__item:has(.faq__btn[aria-expanded="true"]) { border-color: var(--sand); box-shadow: 0 2px 4px rgba(59,42,34,.04), 0 14px 34px rgba(59,42,34,.09); }
 .faq__item h3 { font-size: inherit; font-family: inherit; line-height: inherit; }
 .faq__btn { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 22px 0; background: none; border: 0; text-align: left; cursor: pointer; font-family: var(--font-sans); font-weight: 500; font-size: clamp(1rem, .97rem + .2vw, 1.1rem); line-height: 1.45; color: var(--ink); transition: color 250ms var(--ease); }
 .faq__btn:hover, .faq__btn[aria-expanded="true"] { color: var(--clay-ink); }
@@ -349,8 +348,6 @@ strong { font-weight: 600; color: var(--cocoa); }
 
 /* ---------- 14. Contatti ---------- */
 .form-card { max-width: 640px; margin: 0 auto; background: var(--white); border: var(--hairline); border-radius: var(--radius); box-shadow: var(--shadow-soft); padding: clamp(24px, 3vw, 40px); }
-.demo-banner { display: flex; gap: 10px; align-items: flex-start; padding: 10px 14px; margin-bottom: 22px; border: 1px dashed var(--clay); border-radius: 10px; background: var(--cream); font-size: .84rem; line-height: 1.5; }
-.demo-banner svg { width: 18px; height: 18px; flex: none; color: var(--clay); margin-top: 1px; }
 .field { margin-bottom: 16px; }
 .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; }
 .field label { display: block; font-weight: 500; font-size: .9rem; margin-bottom: 6px; }

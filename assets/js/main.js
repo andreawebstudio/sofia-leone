@@ -179,7 +179,7 @@
   }
   // Con backend configurato, il banner dimostrativo viene rimosso
   if (FORM_CONFIG.endpoint) {
-    const banner = document.getElementById('demo-banner');
+    const banner = null;
     if (banner) banner.remove();
     form.removeAttribute('aria-describedby');
   }
