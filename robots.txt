@@ -1,0 +1,7 @@
+# Versione dimostrativa: non indicizzare fino all'approvazione definitiva.
+# Alla pubblicazione sostituire con:
+#   User-agent: *
+#   Allow: /
+#   Sitemap: https://<dominio-definitivo>/sitemap.xml
+User-agent: *
+Disallow: /
